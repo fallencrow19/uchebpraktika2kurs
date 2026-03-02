@@ -1,0 +1,27 @@
+{
+  "name": "canvas-paint-multiplayer",
+  "version": "1.0.0",
+  "description": "Multiplayer HTML5 Canvas Paint Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/demihe/HTML5-Canvas-Paint-Application.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/demihe/HTML5-Canvas-Paint-Application/issues"
+  },
+  "homepage": "https://github.com/demihe/HTML5-Canvas-Paint-Application#readme"
+}
